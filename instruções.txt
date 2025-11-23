@@ -1,0 +1,34 @@
+=================================================
+=== Pedro Henrique E. Dalla-Lana - 2020420513 ===
+======= TP1 - Computação Gráfica - Boids ========
+=================================================
+
+Estrutura do Código:
+    - main.cpp: Loop principal e controle de entrada
+    - world.cpp/h: Gerenciamento do mundo e boids
+    - boid.cpp/h: Implementação das regras de comportamento
+    - camera.cpp/h: Sistema de câmeras múltiplas
+    - graphics.cpp/h: Renderização 3D e efeitos visuais
+    - vector3.h: Matemática vetorial 3D
+    - logger.h: Sistema de logging
+
+Requisitos para compilação:
+    sudo apt-get install freeglut3-dev libglu1-mesa-dev
+
+Compilar:
+    make clean && make
+
+Executar:
+    ./bin/boids
+
+Controles:
+    Teclas 1-4    : Modos de câmera
+    Tecla +       : Adicionar boid
+    Tecla -       : Remover boid  
+    Tecla F       : Ativar/desativar neblina
+    Tecla G       : Modo Perseguição
+    Tecla P       : Pausar/continuar simulação
+    Tecla I       : Mostrar informações
+    Teclas WASD   : Controlar direção vertical/horizontal do boid alvo
+    Teclas Q/E    : Controlar direção no eixo z do boid alvo
+    ESC           : Sair
